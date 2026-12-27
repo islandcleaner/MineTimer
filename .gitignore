@@ -1,0 +1,9 @@
+/work/
+*.exe
+*.dll
+*.log
+*.dat
+*.id
+*.bat
+*.cmd
+.vs/
