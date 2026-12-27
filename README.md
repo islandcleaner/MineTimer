@@ -2,6 +2,8 @@
 
 Schedule SRBMiner-MULTI on Windows. Pick a daily time window, start a session manually, or let it run all day. MineTimer starts idle by default.
 
+<img src="dashboard.png" width="540" alt="MineTimer 4.0 in dark mode with an eight-hour overnight schedule from 23:00 to 07:00">
+
 ## What you can do
 
 - Set an overnight schedule, such as 23:00 to 07:00.
